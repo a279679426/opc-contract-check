@@ -1,8 +1,12 @@
 # 签前看看 · OPC 合同检查
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/opc-contract-check.html) · [图文教程](https://a279679426.github.io/guide-opc-contract-check.html)
+
+## 自由职业者怎么在本地找出合同里拖延付尾款的条款？
 
 签中文服务合同前，先把付款、验收和解约条款与原文并排核对。浏览器在本地生成初筛报告，支持下载 TXT。
+
+示例合同第 10 行命中 `third-party-payment`。只删去这一句再跑规则，该项消失。
 
 ![示例合同中的风险提示与原文高亮](docs/preview.png)
 

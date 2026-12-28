@@ -1,8 +1,12 @@
 # Contract Review for Independent Contractors
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/opc-contract-check.html) · [Read the guide](https://a279679426.github.io/en/guide-opc-contract-check.html)
+
+## Can I flag pay-when-paid clauses in a Chinese service contract locally?
 
 Check payment, acceptance and termination clauses against the original Chinese service contract. Browser-side rules produce a downloadable TXT report.
+
+Line 10 of the fictional sample triggered `third-party-payment`. Removing only that sentence cleared the flag.
 
 ![Sample review with highlighted clauses](docs/preview.png)
 
